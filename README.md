@@ -1,6 +1,10 @@
+<img src="CmdSwitch/Assets.xcassets/AppIcon.appiconset/appicon-256.png" alt="CmdSwitch app icon" width="128">
+
 # CmdSwitch
 
 A macOS menu bar application that allows you to switch input sources (keyboard layouts and input methods) by pressing the left or right Command key alone.
+
+<img src="docs/screenshot.png" alt="CmdSwitch settings popover opened from the menu bar" width="400">
 
 ## Features
 
