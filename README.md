@@ -1,4 +1,6 @@
-<img src="CmdSwitch/Assets.xcassets/AppIcon.appiconset/appicon-256.png" alt="CmdSwitch app icon" width="128">
+<p align="center">
+  <img src="docs/icon.png" alt="CmdSwitch app icon" width="128">
+</p>
 
 # CmdSwitch
 
